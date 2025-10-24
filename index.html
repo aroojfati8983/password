@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login password</title>
+</head>
+<body>
+
+    <!-- LOGINSECTION -->
+    <h3>Login  here</h3>
+    <form id="login">
+        <input type="email" id="loginEmail" placeholder="Enter your email"><br><br>
+        <input type="password" id="loginPass" placeholder="Enter your password"><br><br>
+        <button type="button" onclick="handleLogin()">Login</button>
+    </form>
+
+    <script>
+        
+        // LOGIN FUNCTION
+        
+        function handleLogin() {
+            // User input
+            let email = document.getElementById('loginEmail').value;
+            let password = document.getElementById('loginPass').value;
+            
+        console.log( email);
+        console.log(password);
+    
+            // Check if field are not empty 
+        
+            if (email && password) {
+                //  show success message
+                alert('Login successful! Welcome back.');
+                
+                
+                
+              //Clear the form
+                document.getElementById('login').reset();
+            } else {
+                //show error message
+                alert(' Please fill in both email and password fields.');
+            }
+            
+        }
+    </script>
+</body>
+</html>
